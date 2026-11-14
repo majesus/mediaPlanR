@@ -1,7 +1,7 @@
 Package: mediaPlanR
 Type: Package
 Title: Reach and Exposure-Distribution Models for Media Planning
-Version: 2.0.0
+Version: 2.0.0.9000
 Date: 2026-10-29
 Authors@R: 
     person(given = "Manuel J.", family = "Sánchez-Franco",

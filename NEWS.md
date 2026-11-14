@@ -1,3 +1,7 @@
+# mediaPlanR (development version)
+
+* No user-visible changes yet.
+
 # mediaPlanR 2.0.0
 
 First CRAN release. It is a complete redesign of the development snapshots

@@ -5,6 +5,7 @@
 
 # mediaPlanR
 
+[![CRAN status](https://www.r-pkg.org/badges/version/mediaPlanR)](https://CRAN.R-project.org/package=mediaPlanR)
 [![R-CMD-check](https://github.com/majesus/mediaPlanR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/majesus/mediaPlanR/actions/workflows/R-CMD-check.yaml)
 
 **mediaPlanR estimates how many people a media plan reaches, and how many
@@ -22,6 +23,14 @@ document is meant to be read in order: first the ideas, then a plan worked from
 start to finish, then how to choose a model and how to use your own data. The outputs shown below were produced by the code next to them.
 
 ## Installation
+
+Install the released version from CRAN:
+
+```r
+install.packages("mediaPlanR")
+```
+
+Install the development version from GitHub:
 
 ```r
 # install.packages("pak")

@@ -1,7 +1,8 @@
 ## Submission preparation
 
 mediaPlanR 2.0.0, first CRAN submission. Prepared 2026-10-28, updated 2026-10-29.
-This package has NOT been submitted to CRAN.
+Submitted to CRAN on 2026-10-29 and accepted; the Windows binary build was
+announced on 2026-11-14 (R 4.6.2).
 
 ## Validated source and archive
 
