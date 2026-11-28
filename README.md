@@ -8,6 +8,7 @@
 [![CRAN status](https://www.r-pkg.org/badges/version/mediaPlanR)](https://CRAN.R-project.org/package=mediaPlanR)
 [![R-CMD-check](https://github.com/majesus/mediaPlanR/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/majesus/mediaPlanR/actions/workflows/R-CMD-check.yaml)
 [![CRAN downloads](https://cranlogs.r-pkg.org/badges/grand-total/mediaPlanR)](https://cran.r-project.org/package=mediaPlanR)
+[![CRAN DOI](https://img.shields.io/badge/DOI-10.32614%2FCRAN.package.mediaPlanR-blue)](https://doi.org/10.32614/CRAN.package.mediaPlanR)
 
 **mediaPlanR estimates how many people a media plan reaches, and how many
 times, from the audience figures a planner already has.**
