@@ -91,11 +91,13 @@ jobs:
           mkdir -p cran_submission/ci
           cd cran_submission/ci
           R CMD build ../..
-          R CMD check --as-cran --run-donttest mediaPlanR_2.0.0.tar.gz
+          version=$(sed -n 's/^Version:[[:space:]]*//p' ../../DESCRIPTION)
+          tarball="mediaPlanR_${version}.tar.gz"
+          R CMD check --as-cran --run-donttest "$tarball"
           if grep -Eq '^Status:.*(ERROR|WARNING)' mediaPlanR.Rcheck/00check.log; then
             exit 1
           fi
-          sha256sum mediaPlanR_2.0.0.tar.gz > SHA256SUMS
+          sha256sum "$tarball" > SHA256SUMS
 
       - name: Preserve the submission archive and its check log
         if: always() && matrix.config.manual == true
@@ -103,7 +105,7 @@ jobs:
         with:
           name: CRAN-submission-${{ github.sha }}
           path: |
-            cran_submission/ci/mediaPlanR_2.0.0.tar.gz
+            cran_submission/ci/mediaPlanR_*.tar.gz
             cran_submission/ci/SHA256SUMS
             cran_submission/ci/mediaPlanR.Rcheck/00check.log
             cran_submission/ci/mediaPlanR.Rcheck/mediaPlanR-manual.pdf
